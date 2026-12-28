@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-J7iluub/BjvLNYGSSd3In0eqjR913dhrYp6ud8fdxQA=' 'sha256-tvuDiakLOKznWO3O12X3gj1FThvHsNuPWiu7fZT6gTE=' 'sha256-x+HtXlrLErcwL5ytEZwla4qbO6gb+5q66rx13OmEHgQ='; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
-<title>逐梦演艺圈 · 捏脸模拟器</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-J7iluub/BjvLNYGSSd3In0eqjR913dhrYp6ud8fdxQA=' 'sha256-tvuDiakLOKznWO3O12X3gj1FThvHsNuPWiu7fZT6gTE=' 'sha256-vJVxqQmXd9C20RmMLudmt1HyM0c66/Hgdc8Eiyuoq34='; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>捏脸模拟器</title>
 <style>*{box-sizing:border-box}
 :root{font-family:Inter,"Segoe UI","Microsoft YaHei",sans-serif;color:#242a2a;background:#fffcfa;--teal:#873853;--border:#e6e6df;--muted:#686e6b;--paper:#fffcfa;--tint:#f8e9ed;--panel:clamp(360px,30vw,434px)}
 html,body{margin:0;height:100%}
@@ -156,7 +156,7 @@ dialog p{font-size:13px;color:#626b66;line-height:1.65}
 </head>
 <body>
 <header>
- <div class="brand"><svg viewBox="0 0 38 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4.5"><path d="M3 28V12Q3 3 10 3T17 12V22Q17 29 21 29T25 22V9Q25 3 30 3T35 9V28"/></svg>逐梦演艺圈</div>
+ <div class="brand"><svg viewBox="0 0 38 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4.5"><path d="M3 28V12Q3 3 10 3T17 12V22Q17 29 21 29T25 22V9Q25 3 30 3T35 9V28"/></svg>捏脸模拟器</div>
  <span class="divider"></span><span class="project">新人试镜　/　01　定妆</span>
  <div class="auto" id="state" role="status">本机草稿</div>
  <div class="tools">
@@ -200,7 +200,7 @@ dialog p{font-size:13px;color:#626b66;line-height:1.65}
    <div class="title"><h2>试镜妆造</h2><button id="more" aria-expanded="false" data-i="chevron-down">更多</button></div>
    <div id="swatches"></div>
   </div>
-  <footer>MORPH　/　逐梦演艺圈 <span>0.1</span> <i></i> 本机离线版</footer>
+  <footer>MORPH　/　捏脸模拟器 <span>0.1</span> <i></i> 本机离线版</footer>
  </aside>
 </main>
 <dialog id="exports">
@@ -1026,7 +1026,7 @@ else (()=>{
  window.addEventListener('pagehide',()=>{if(loaded||saveTimer||session.history.length)persist()});
  function download(blob,name){
   const a=document.createElement('a'),url=URL.createObjectURL(blob);
-  a.href=url;a.download='MORPH-'+name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
+  a.href=url;a.download='捏脸模拟器-'+name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
  }
  $('save').onclick=()=>{
   if(session.before||comparing)return;
@@ -1066,7 +1066,7 @@ else (()=>{
    };
    const face='"Microsoft YaHei","PingFang SC",sans-serif';
    write('M O R P H    /    C A S T I N G',40,73,'bold 32px Georgia',640);
-   write('逐梦演艺圈     01',776,73,'bold 31px '+face,266);
+   write('捏脸模拟器     01',776,73,'bold 31px '+face,266);
    write('TAKE  0'+(1+scripts.indexOf(job)),77,184,'italic 37px Georgia',400);
    write(name,44,1286,'bold 74px '+face,510,'#29222b');
    write('《'+job.title+'》',594,1255,'bold 44px '+face,443);
